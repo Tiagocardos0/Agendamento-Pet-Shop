@@ -1,0 +1,16 @@
+body > header {
+    padding-inline: 1.25rem;
+    margin-top: 1.3125rem;
+    margin-bottom: 2rem;
+    padding-top: .75rem;
+    
+    h1 {
+        font: var(--title);
+        color: #F5F4F5;
+    }
+
+    p {
+        font: var(--paragraph-medium);
+        color: var(--gray300);
+    }
+}

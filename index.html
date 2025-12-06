@@ -1,17 +1,79 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-Br">
 
 <head>
     <meta charset="UTF-8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
     <title>Document</title>
+    <link rel="stylesheet" href="./src/css/style.css">
 </head>
 
 <body>
+    <div class="logo">
+        <img src="./src/assets/logo.svg" alt="logo">
+    </div>
+    <header>
+        <h1>Sua agenda</h1>
+        <p>Aqui você pode ver todos os clientes e serviços agendados para hoje.</p>
+        <div class="date-container">
+            <input type="date" />
+        </div>
+
+    </header>
+
+    <main class="agenda">
+
+        <!-- Manhã -->
+        <section class="period morning">
+            <header>
+                <div>
+                    <img src="./src/assets/Sun-Fog.svg" alt="morning">
+                    <h2>Manhã</h2>
+                </div>
+                <span class="scheduling-time">09h-12h</span>
+            </header>
+            <ul role="list" id="appointments">
+                <li><strong>09:00 Tiago</strong> / vacinação <a href="#">Remover agendamento</a></li>
+                <li><strong>09:00 Tiago</strong> / vacinação <a href="#">Remover agendamento</a></li>
+                <li><strong>09:00 Tiago</strong> / vacinação <a href="#">Remover agendamento</a></li>
+            </ul>
+        </section>
+
+        <section class="period afternoon">
+            <header>
+                <div>
+                    <img src="./src/assets/Cloud-Sun 4.svg" alt="afternoon">
+                    <h2>Tarde</h2>
+                </div>
+                <span class="scheduling-time">13h-18h</span>
+            </header>
+            <ul id="appointments">
+                <li>Nenhum agendamento</li>
+            </ul>
+        </section>
+
+        <section class="period night">
+            <header>
+                <div>
+                    <img src="./src/assets/Moon-Stars--Streamline-Solar.svg" alt="night">
+                    <h2>Noite</h2>
+                </div>
+                <span class="scheduling-time">19h-21h</span>
+            </header>
+            <ul id="appointments">
+                <li>Nenhum agendamento</li>
+            </ul>
+        </section>
+        <button>Novo agendamento</button>
+
+    </main>
 
 </body>
 
