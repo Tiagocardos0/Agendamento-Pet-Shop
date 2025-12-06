@@ -20,9 +20,12 @@
         <img src="./src/assets/logo.svg" alt="logo">
     </div>
     <header>
-        <h1>Sua agenda</h1>
-        <p>Aqui você pode ver todos os clientes e serviços agendados para hoje.</p>
+        <div>
+            <h1>Sua agenda</h1>
+            <p>Aqui você pode ver todos os clientes e serviços agendados para hoje.</p>
+        </div>
         <div class="date-container">
+            <img src="./src/assets/Calendar-Minimalistic--Streamline-Solar.svg" alt="calendario">
             <input type="date" />
         </div>
 
@@ -40,9 +43,19 @@
                 <span class="scheduling-time">09h-12h</span>
             </header>
             <ul role="list" id="appointments">
-                <li><strong>09:00 Tiago</strong> / vacinação <a href="#">Remover agendamento</a></li>
-                <li><strong>09:00 Tiago</strong> / vacinação <a href="#">Remover agendamento</a></li>
-                <li><strong>09:00 Tiago</strong> / vacinação <a href="#">Remover agendamento</a></li>
+                <li>
+                    <div class="details">
+                        <span class="hour">09:00</span>
+                        <div class="client-info">
+                            <strong class="pet-name">Thor</strong>
+                            <span class="owner">/Fernanda Costa</span>
+                        </div>
+                    </div>
+
+                    <span class="description">Vacinação</span>
+                    <a href="#">Remover agendamento</a>
+                </li>
+                
             </ul>
         </section>
 
@@ -54,8 +67,8 @@
                 </div>
                 <span class="scheduling-time">13h-18h</span>
             </header>
-            <ul id="appointments">
-                <li>Nenhum agendamento</li>
+            <ul role="list" id="appointments">
+                <li>Sem agendamento</li>
             </ul>
         </section>
 
@@ -67,8 +80,8 @@
                 </div>
                 <span class="scheduling-time">19h-21h</span>
             </header>
-            <ul id="appointments">
-                <li>Nenhum agendamento</li>
+            <ul role="list" id="appointments">
+                <li>Sem agendamento</li>
             </ul>
         </section>
         <button>Novo agendamento</button>

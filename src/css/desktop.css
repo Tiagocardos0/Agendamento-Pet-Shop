@@ -1,0 +1,42 @@
+@media (width >=75em) {
+    .agenda {
+        max-width: 44.4375rem;
+        margin: auto;
+    }
+
+    body > header {
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        gap: 1rem;
+        margin-inline: auto;
+        margin-bottom: 2rem;
+        max-width: 41.80rem;
+        padding: 0;
+    }
+
+    .period {
+        #appointments {
+            & li {
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+
+                & .details {
+                    gap: 1.5rem;
+                }
+
+                & a {
+                    position: static;
+                }
+
+            }
+        }
+    }
+
+    button {
+        position: fixed;
+        bottom: 1.875rem;
+        right: 1.875rem;
+    }
+}

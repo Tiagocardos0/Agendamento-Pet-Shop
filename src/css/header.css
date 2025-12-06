@@ -13,4 +13,6 @@ body > header {
         font: var(--paragraph-medium);
         color: var(--gray300);
     }
+
+    
 }

@@ -10,7 +10,6 @@
     background-color: #2E2C30;
     border-radius: 0.625rem;
 
-
     header {
         width: 100%;
         height: 3rem;
@@ -52,11 +51,20 @@
         & li {
             position: relative;
             height: 6rem;
-            padding: .75rem .75rem .75rem 2.25rem;
-            border-bottom: 0.0625rem solid var(--border-primary);
+            padding: .75rem .75rem .75rem ;
             list-style: none;
+            display: flex;
+            flex-direction: column;
 
-            & strong {
+            & .details {
+                width: max-content;
+                height: max-content;
+                display: flex;
+                gap: 0.75rem;
+            }
+
+            & .hour,
+            .pet-name {
                 font: var(--label-large);
                 color: var(--content-primary);
             }
@@ -69,6 +77,14 @@
                 font: var(--paragraph-small);
                 color: var(--content-tertiary);
             }
+
+            & a:hover {
+                color: rgba(255, 0, 0, 0.552);
+            }
+        }
+
+        & li+li {
+            border-top: 0.0625rem solid var(--border-primary);
         }
     }
 }
