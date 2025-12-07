@@ -1,10 +1,13 @@
-.date-container {
+.date {
   position: relative;
   display: inline-block;
-  margin-top: 0.75rem;
 }
 
-.date-container img {
+.time {
+  position: relative;
+}
+
+.date img, .time img {
   position: absolute;
   left: 10px;
   top: 50%;
@@ -13,7 +16,7 @@
   width: 20px;
 }
 
-.date-container input[type="date"] {
+.date input[type="date"], .time input[type="time"] {
   width: 100%;
   color: var(--content-secondary);
   font-size: 0.9375rem;
@@ -21,13 +24,15 @@
   font-family: var(--inter);
   padding: 0.75rem 2.5rem 0.75rem 2.5rem;
   border: 0.0625rem solid var(--border-primary);
+  outline: none;
   border-radius: 0.375rem;
   cursor: pointer;
   appearance: none;
   -webkit-appearance: none;
 }
 
-.date-container input[type="date"]::-webkit-calendar-picker-indicator {
+.date input[type="date"]::-webkit-calendar-picker-indicator,
+.time input[type="time"]::-webkit-calendar-picker-indicator {
   position: absolute;
   right: 0.625rem;
   width: 1.5rem;
@@ -36,7 +41,7 @@
   cursor: pointer;
 }
 
-.date-container::after {
+.date::after, .time::after {
   content: "";
   background: url("../assets/Iconarrow.svg") no-repeat center / 1.25rem;
   width: 1.5rem;
@@ -46,4 +51,12 @@
   top: 50%;
   transform: translateY(-50%);
   pointer-events: none;
+}
+
+.date-container, .hour-container {
+  & label {
+    font: var(--label-medium);
+    color: var(--content-primary);
+    display: flex;
+  }
 }

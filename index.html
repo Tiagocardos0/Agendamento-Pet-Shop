@@ -24,11 +24,11 @@
             <h1>Sua agenda</h1>
             <p>Aqui você pode ver todos os clientes e serviços agendados para hoje.</p>
         </div>
-        <div class="date-container">
+
+        <div class="date">
             <img src="./src/assets/Calendar-Minimalistic--Streamline-Solar.svg" alt="calendario">
             <input type="date" />
         </div>
-
     </header>
 
     <main class="agenda">
@@ -55,7 +55,7 @@
                     <span class="description">Vacinação</span>
                     <a href="#">Remover agendamento</a>
                 </li>
-                
+
             </ul>
         </section>
 
@@ -84,8 +84,67 @@
                 <li>Sem agendamento</li>
             </ul>
         </section>
-        <button>Novo agendamento</button>
+        <button class="new-schedule">Novo agendamento</button>
 
+        <div class="modal-overlay" id="modal-add">
+            <div class="modal">
+                <button class="modal-close" aria-label="Fechar modal"></button>
+                <header>
+                    <h2>Agende um atendimento</h2>
+                    <p>Preencha os dados do cliente para realizar o agendamento:</p>
+                </header>
+
+                <form id="appointment-form">
+                    <div class="input-group">
+                        <label for="owner">Nome do Dono</label>
+                        <div class="input-content">
+                            <img src="./src/assets/User--Streamline-Solar.svg" alt="usuario">
+                            <input type="text" id="owner" required placeholder="Tiago cardoso">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="pet-name">Nome do Pet</label>
+                        <div class="input-content">
+                            <img src="./src/assets/pet-paw--paw-foot-animals-pets-footprint-track-hotel.svg"
+                                alt="pegada">
+                            <input type="text" id="pet-name" required placeholder="Ralf">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="phone">Telefone</label>
+                        <div class="input-content">
+                            <img src="./src/assets/Phone--Streamline-Solar.svg" alt="phone">
+                            <input type="text" id="phone" required placeholder="(00) 0 0000-0000">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="info">Descrição do serviço</label>
+                        <textarea id="info" placeholder="Banho e tosa"></textarea>
+                    </div>
+
+                    <div class="date-hour-container">
+                        <div class="date-container">
+                            <label for="scheduling-date">data</label>
+                            <div class="date">
+                                <img src="./src/assets/Calendar-Minimalistic--Streamline-Solar.svg" alt="calendario">
+                                <input type="date" id="scheduling-date" />
+                            </div>
+                        </div>
+                        <div class="hour-container">
+                            <label for="scheduling-hour">Hora</label>
+                            <div class="time">
+                                <img src="./src/assets/Clock-Circle.svg" alt="clock">
+                                <input type="time" id="scheduling-hour" value="12:00" />
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="to-schedule">Agendar</button>
+                </form>
+            </div>
+        </div>
     </main>
 
 </body>

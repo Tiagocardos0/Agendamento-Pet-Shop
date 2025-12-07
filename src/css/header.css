@@ -12,7 +12,6 @@ body > header {
     p {
         font: var(--paragraph-medium);
         color: var(--gray300);
+        margin-bottom: 0.75rem;
     }
-
-    
 }

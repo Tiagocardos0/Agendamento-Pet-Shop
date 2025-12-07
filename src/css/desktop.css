@@ -13,6 +13,10 @@
         margin-bottom: 2rem;
         max-width: 41.80rem;
         padding: 0;
+
+        & p {
+            margin-bottom: 0;
+        }
     }
 
     .period {
@@ -29,14 +33,17 @@
                 & a {
                     position: static;
                 }
-
             }
         }
     }
 
-    button {
+    button.new-schedule {
         position: fixed;
         bottom: 1.875rem;
         right: 1.875rem;
+    }
+
+    .date-container {
+        margin-top: 0;
     }
 }

@@ -1,6 +1,7 @@
 body {
     background-color: #14151D;
-
+    position: relative;
+    
     & .logo {
         background-color: #2E2C30;
         width: 9.5625rem;
