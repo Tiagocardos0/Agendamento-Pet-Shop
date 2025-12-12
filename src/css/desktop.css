@@ -4,7 +4,7 @@
         margin: auto;
     }
 
-    body > header {
+    body>header {
         display: flex;
         justify-content: space-between;
         align-items: start;
@@ -33,6 +33,18 @@
                 & a {
                     position: static;
                 }
+            }
+
+            & li>* {
+                flex: 1;
+            }
+
+            & .description {
+                text-align: center;
+            }
+
+            & a {
+                text-align: right;
             }
         }
     }

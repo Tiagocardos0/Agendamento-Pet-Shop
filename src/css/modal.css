@@ -94,6 +94,7 @@
                 outline: none;
                 padding-inline: 1rem;
                 padding-top: .75rem;
+                resize: none;
             }
         }
 
