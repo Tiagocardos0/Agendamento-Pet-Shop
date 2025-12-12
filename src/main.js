@@ -1,2 +1,3 @@
 import "./modules/buttons/new-schedule.js";
-import "./modules/buttons/to-schedule.js";
+import "./modules/buttons/close-schedule.js";
+import "./modules/form.js";

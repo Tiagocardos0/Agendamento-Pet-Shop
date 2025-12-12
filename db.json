@@ -1,11 +1,21 @@
 {
-    "schedule": {
-        "id": 10,
-        "date": "2024-06-15"
+  "schedules": [
+    {
+      "id": "1a5f",
+      "nome": "TIAGO",
+      "pet": "RALF",
+      "telefone": "88999898989",
+      "data": "2025-12-15",
+      "horario": "16:03"
     },
-
-    "date": {
-        "id": 11,
-        "date": "2024-06-20"
+    {
+      "id": "8f81",
+      "nome": "Tiago cardoso",
+      "pet": "ciro",
+      "telefone": "859918880961",
+      "info": "banho e tosa",
+      "data": "2025-12-22",
+      "horario": "17:01"
     }
+  ]
 }
