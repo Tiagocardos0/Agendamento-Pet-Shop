@@ -1,12 +1,17 @@
 import { getSchedules } from "./showSchedule.js";
 import { deleteSchedule } from "./deleteSchedules.js";
+const dateInput = document.querySelector("#filter-date");
 
-export async function renderSchedules() {
+export async function renderSchedules(filterDate = null) {
   const morning = document.querySelector(".morning .appointments");
   const afternoon = document.querySelector(".afternoon .appointments");
   const night = document.querySelector(".night .appointments");
 
   const schedules = await getSchedules();
+
+  const filtered = filterDate
+    ? schedules.filter(s => s.data === filterDate)
+    : schedules;
 
   const getPeriod = (horario) => {
     const hour = Number(horario.split(":")[0]);
@@ -21,15 +26,14 @@ export async function renderSchedules() {
     night: []
   };
 
-  schedules.forEach(schedule => {
+  filtered.forEach(schedule => {
     const period = getPeriod(schedule.horario);
     periods[period].push(schedule);
   });
 
   const renderList = (container, list) => {
     container.innerHTML = list.length
-      ? list
-          .map(s => `
+      ? list.map(s => `
             <li>
               <div class="details">
                 <span class="hour">${s.horario}</span>
@@ -41,8 +45,7 @@ export async function renderSchedules() {
               <span class="description">${s.info ?? ""}</span>
               <a href="#" class="delete-btn" data-id="${s.id}">Remover</a>
             </li>
-          `)
-          .join("")
+          `).join("")
       : "<li>Sem agendamentos</li>";
   };
 
@@ -51,19 +54,28 @@ export async function renderSchedules() {
   renderList(night, periods.night);
 }
 
-await renderSchedules();
+let today = null;
+if (dateInput) {
+  today = new Date().toISOString().split("T")[0];
+  dateInput.value = today;
+
+  dateInput.addEventListener("change", () => {
+    renderSchedules(dateInput.value);
+  });
+}
+
+await renderSchedules(today);
 
 document.addEventListener("click", async (e) => {
   if (e.target.classList.contains("delete-btn")) {
     e.preventDefault();
 
     const id = e.target.dataset.id;
-
     const ok = await deleteSchedule(id);
 
     if (ok) {
-      // recarrega a lista
-      renderSchedules();
+      const selectedDate = dateInput?.value ?? null;
+      renderSchedules(selectedDate);
     }
   }
 });
