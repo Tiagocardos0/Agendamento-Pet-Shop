@@ -20,7 +20,7 @@
     }
 
     .period {
-        #appointments {
+        .appointments {
             & li {
                 flex-direction: row;
                 align-items: center;

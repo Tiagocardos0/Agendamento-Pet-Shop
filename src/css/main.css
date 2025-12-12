@@ -40,7 +40,7 @@
         }
     }
 
-    #appointments {
+    .appointments {
         font: var(--paragraph-medium);
         color: var(--content-secondary);
         padding: 1.25rem;
