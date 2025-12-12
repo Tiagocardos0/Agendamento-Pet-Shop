@@ -1,4 +1,5 @@
 import { getSchedules } from "./showSchedule.js";
+import { deleteSchedule } from "./deleteSchedules.js";
 
 export async function renderSchedules() {
   const morning = document.querySelector(".morning .appointments");
@@ -38,7 +39,7 @@ export async function renderSchedules() {
                 </div>
               </div>
               <span class="description">${s.info ?? ""}</span>
-              <a href="#">Remover</a>
+              <a href="#" class="delete-btn" data-id="${s.id}">Remover</a>
             </li>
           `)
           .join("")
@@ -51,3 +52,18 @@ export async function renderSchedules() {
 }
 
 await renderSchedules();
+
+document.addEventListener("click", async (e) => {
+  if (e.target.classList.contains("delete-btn")) {
+    e.preventDefault();
+
+    const id = e.target.dataset.id;
+
+    const ok = await deleteSchedule(id);
+
+    if (ok) {
+      // recarrega a lista
+      renderSchedules();
+    }
+  }
+});
