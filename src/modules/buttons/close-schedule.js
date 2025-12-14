@@ -14,7 +14,6 @@ if (btnClose) {
 
 if (btnToSchedule) {
     btnToSchedule.addEventListener('click', () => {
-        alert('Agendamento realizado com sucesso!');
         closeModal();
     });
 }

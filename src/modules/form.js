@@ -33,3 +33,15 @@ form.addEventListener("submit", async (e) => {
         console.error(error);
     }
 });
+
+owner.addEventListener("input", () => {
+    owner.value = owner.value.replace(/[^A-Za-zÀ-ÖØ-öø-ÿ\s]/g, "");
+})
+
+petName.addEventListener("input", () => {
+  petName.value = petName.value.replace(/[^A-Za-zÀ-ÖØ-öø-ÿ\s]/g, "");
+});
+
+phone.addEventListener("input", () => {
+    phone.value = phone.value.replace(/\D/g, "");
+})
