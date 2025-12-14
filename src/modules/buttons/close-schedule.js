@@ -12,12 +12,6 @@ if (btnClose) {
     btnClose.addEventListener('click', closeModal);
 }
 
-if (btnToSchedule) {
-    btnToSchedule.addEventListener('click', () => {
-        closeModal();
-    });
-}
-
 if (modal) {
     modal.addEventListener('click', (event) => {
         if (event.target === modal) {
