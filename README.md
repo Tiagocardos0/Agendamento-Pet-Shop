@@ -166,3 +166,174 @@ Servir como base para migração futura para um backend real (Node.js + Express)
 O json-server é utilizado apenas para fins de estudo e prototipação
 
 Em produção, recomenda-se migrar as regras para o backend
+
+-------------------------------------------------------------------------------------
+
+🐾 Pet Shop Scheduling System
+
+A web-based pet shop appointment scheduling system, designed to organize services efficiently, prevent time conflicts, and provide a smooth user experience.
+
+The application allows users to create, view, and delete appointments, automatically organizing them by time period (morning, afternoon, and night).
+
+📌 Features
+📅 Schedule
+
+View appointments by selected date
+
+Appointments grouped by sections:
+
+🌅 Morning
+
+🌇 Afternoon
+
+🌙 Night
+
+Each section displays:
+
+Period icon
+
+Period name
+
+Time range
+
+🧾 Appointments
+
+Each appointment shows:
+
+Appointment time
+
+Pet name
+
+Owner (tutor) name
+
+Service description
+
+Option to delete the appointment
+
+➕ “Schedule an Appointment” Modal
+
+“New appointment” button opens the scheduling modal
+
+Modal behavior:
+
+Blocks background interaction
+
+Automatically focuses on the first input field
+
+Scheduling form fields:
+
+Owner name
+
+Pet name
+
+Phone number
+
+Service description
+
+Date
+
+Time
+
+Button to submit the appointment
+
+Modal closes only after successful submission
+
+⚙️ Behavior and Business Rules
+📌 Automatic organization
+
+When an appointment is created:
+
+It is placed in the correct section (Morning / Afternoon / Night)
+
+Appointments are sorted by time
+
+📌 Date filtering
+
+Changing the date at the top of the schedule:
+
+Updates the agenda view
+
+Displays only appointments for the selected date
+
+📌 Deletion
+
+Deleting an appointment:
+
+Removes it immediately from the UI
+
+Deletes the data from the backend
+
+🔒 Validations and Rules
+
+❌ Conflict prevention
+Two appointments cannot be scheduled at the same time on the same date
+
+❌ Required fields
+
+Owner name
+
+Pet name
+
+Phone number
+
+Service description
+
+Date
+
+Time
+
+❌ Invalid dates
+
+Appointments cannot be scheduled in the past
+
+⏰ Valid time ranges
+
+Only times within allowed business hours are available
+
+Times outside the valid ranges are blocked
+
+🚫 Invalid submission
+
+Prevents submission with empty or invalid fields
+
+Displays clear validation messages per field
+
+🧠 User Experience (UX)
+
+Submit button is disabled during submission
+
+Prevents duplicate submissions
+
+Clear success and error messages
+
+Real-time UI updates
+
+🛠️ Technologies Used
+
+HTML5
+
+CSS3
+
+JavaScript (ES Modules)
+
+JSON Server (mock backend)
+
+Fetch API
+
+🚀 Project Goal
+
+This project was developed to:
+
+Apply real-world business rules
+
+Simulate a professional scheduling system
+
+Practice clean code, validations, and UX
+
+Serve as a foundation for future migration to a real backend (Node.js + Express)
+
+📂 Notes
+
+json-server is used only for development and learning purposes
+
+For production use, migrating to a real backend is recommended
