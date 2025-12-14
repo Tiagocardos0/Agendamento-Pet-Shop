@@ -13,6 +13,8 @@ export async function renderSchedules(filterDate = null) {
     ? schedules.filter(s => s.data === filterDate)
     : schedules;
 
+    filtered.sort((a, b) => a.horario.localeCompare(b.horario));
+
   const getPeriod = (horario) => {
     const hour = Number(horario.split(":")[0]);
     if (hour < 12) return "morning";

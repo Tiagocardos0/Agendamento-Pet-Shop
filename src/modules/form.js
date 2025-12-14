@@ -8,7 +8,7 @@ const phone = document.querySelector("#phone");
 const schedulingDate = document.querySelector("#scheduling-date");
 const schedulingTime = document.querySelector("#scheduling-hour");
 const info = document.querySelector("#info");
-
+const modal = document.querySelector(".modal-overlay");
 const submitBtn = form.querySelector("button[type='submit']");
 
 form.addEventListener("submit", async (e) => {
@@ -59,8 +59,6 @@ form.addEventListener("submit", async (e) => {
         submitBtn.disabled = false;
     }
 });
-
-
 
 owner.addEventListener("input", () => {
     owner.value = owner.value.replace(/[^A-Za-zÀ-ÖØ-öø-ÿ\s]/g, "");
